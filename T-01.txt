@@ -1,0 +1,12 @@
+Card: T-01
+Title: Search Suppliers by Product
+
+User Story:
+As an exporter,
+I want to search suppliers by product,
+so that I can find who can provide the fruit I need.
+
+Acceptance Criteria:
+1. The user can select or type a product name in the search filter.
+2. Clicking "Search suppliers" displays suppliers that match the product.
+3. If no supplier matches, the system shows "No suppliers found".
