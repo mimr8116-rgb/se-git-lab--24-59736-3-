@@ -1,0 +1,12 @@
+Card: T-02
+Title: View Supplier Details
+
+User Story:
+As an exporter,
+I want to open a supplier details page,
+so that I can see their products, harvest season and contact information.
+
+Acceptance Criteria:
+1. Each supplier card has a "View details" button.
+2. Clicking the button opens the supplier detail page.
+3. The detail page shows products, quantity, price and harvest months.
